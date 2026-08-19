@@ -7,7 +7,7 @@ st.title("🤖 My AI Assistant")
 st.caption("Welcome! Ask me anything, and I'll reply in the same language you use.")
 
 # حطي الـ Token الجديد هنا
-HF_TOKEN = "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"
+HF_TOKEN = st.secrets["HF_TOKEN"]
 
 # بدلي السطر بتاع client بالسطر ده:
 client = InferenceClient(
